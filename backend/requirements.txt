@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-google-genai
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+alembic
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+faker
+httpx
